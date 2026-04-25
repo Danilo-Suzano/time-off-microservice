@@ -1,0 +1,25 @@
+export enum DiscrepancyClassification {
+  EXTERNAL_HCM_MUTATION = 'EXTERNAL_HCM_MUTATION',
+  LOST_READYON_WRITE = 'LOST_READYON_WRITE',
+  IN_FLIGHT = 'IN_FLIGHT',
+  UNKNOWN = 'UNKNOWN',
+}
+
+export enum DiscrepancyResolution {
+  AUTO_ADOPT_HCM = 'AUTO_ADOPT_HCM',
+  MANUAL_REVIEW = 'MANUAL_REVIEW',
+  RESUBMIT = 'RESUBMIT',
+  PENDING = 'PENDING',
+}
+
+export enum ReconciliationKind {
+  BATCH_INGEST = 'BATCH_INGEST',
+  SCHEDULED_SAMPLE = 'SCHEDULED_SAMPLE',
+  ON_DEMAND = 'ON_DEMAND',
+}
+
+export enum ReconciliationStatus {
+  RUNNING = 'RUNNING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+}
